@@ -360,7 +360,7 @@ window.Quarto = {
 <section id="einführung" class="level2" data-number="E.1">
 <h2 data-number="E.1" class="anchored" data-anchor-id="einführung"><span class="header-section-number">E.1</span> Einführung</h2>
 <p>Bei der Überprüfung der Promotionsbedingungen aufgrund einer Notenliste wäre es nützlich gewesen, wenn Fach und Note gemeinsam abgespeichert gewesen wären. Python-Listen eignen sich dafür eher weniger. Aber Python stellt dafür die Datenstruktur Dictionary zur Verfügung. In einem Python-Dictionary werden <code>key</code>-<code>value</code>-Paare gespeichert. Dabei spielt es keine Rolle, was für einen Datentyp <code>key</code> und <code>value</code> haben. Wenn wir also eine Notenliste als Python-Dictionary speichern wollen, können wir die Fachbezeichnung als <code>key</code> und die Note als <code>value</code> verwenden. Wie ein solches Python-Dictionary angelegt wird, zeigt die folgende Code-Zelle.</p>
-<div id="b4f963fd" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.119395Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.119294Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.124278Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.123599Z&quot;}}" data-execution_count="1">
+<div id="b4f963fd" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.119395Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.119294Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.124278Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.123599Z&quot;}}" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb1"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a>noten <span class="op">=</span> {</span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">'D'</span>: <span class="dv">5</span>,</span>
 <span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">'F'</span>: <span class="fl">4.5</span>,</span>
@@ -373,6 +373,36 @@ window.Quarto = {
 <span id="cb1-10"><a href="#cb1-10" aria-hidden="true" tabindex="-1"></a>    <span class="st">'PPP'</span>: <span class="fl">4.5</span>,</span>
 <span id="cb1-11"><a href="#cb1-11" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
+<p>In dieser Code-Zelle kommen zwei verschiedene Zeichen vor, die beide etwas mit Zuweisen zu tun haben: das Gleichheitszeichen <code>=</code> und der Doppelpunkt <code>:</code>. Sie haben aber unterschiedliche Aufgaben.</p>
+<p><strong>Das Gleichheitszeichen <code>=</code></strong> ist der Zuweisungsoperator, den wir bereits von den Variablen kennen. Er verbindet einen <em>Namen</em> mit einem <em>Objekt</em>. Mit <code>noten = {...}</code> wird also das ganze Dictionary unter dem Variablennamen <code>noten</code> abgelegt. Über diesen Namen können wir später auf das Dictionary zugreifen. Das Gleichheitszeichen steht ausserhalb der geschweiften Klammern und kommt in dieser Anweisung nur einmal vor.</p>
+<p><strong>Der Doppelpunkt <code>:</code></strong> steht innerhalb der geschweiften Klammern. Er ist kein eigener Befehl, sondern Teil der Schreibweise eines Dictionaries. Er verbindet jeweils einen <code>key</code> mit dem dazugehörigen <code>value</code> zu einem <code>key</code>-<code>value</code>-Paar. <code>'D': 5</code> bedeutet also: «Zum Schlüssel <code>'D'</code> gehört der Wert <code>5</code>.» Die einzelnen Paare werden durch Kommas voneinander getrennt.</p>
+<p>Vereinfacht gesagt:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 12%">
+<col style="width: 38%">
+<col style="width: 49%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Zeichen</th>
+<th>Wo?</th>
+<th>Was wird verbunden?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><code>=</code></td>
+<td>ausserhalb des Dictionaries</td>
+<td>Variablenname ↔︎ ganzes Dictionary</td>
+</tr>
+<tr class="even">
+<td><code>:</code></td>
+<td>innerhalb des Dictionaries</td>
+<td><code>key</code> ↔︎ <code>value</code> (ein einzelnes Paar)</td>
+</tr>
+</tbody>
+</table>
 <p>Über ein Dictionary kann ebenfalls in einer <code>for</code>-Schleife iteriert werden:</p>
 <div id="e77c17c8" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.125726Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.125640Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.127925Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.127457Z&quot;}}" data-execution_count="2">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb2"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> fach, note <span class="kw">in</span> noten.items():</span>
@@ -389,7 +419,7 @@ BG/Mu: 5
 PPP: 4.5</code></pre>
 </div>
 </div>
-<p>Die Methode <code>items()</code> stellt dabei die Möglichkeit zur Verfügung, <code>key</code> und <code>value</code> gleichzeitig auszulesen und einer Laufvariablen zuzuweisen. Es ist zwar auch möglich, in einer einfachen <code>for</code>-Schleife über ein Dictionary zu iterieren, das ist aber etwas weniger komfortabel.</p>
+<p>Die Methode <code>items()</code> stellt dabei die Möglichkeit zur Verfügung, <code>key</code> und <code>value</code> gleichzeitig auszulesen und einer Laufvariablen zuzuweisen. Es ist zwar auch möglich, in einer einfachen <code>for</code>-Schleife über ein Dictionary zu iterieren, das ist aber etwas weniger komfortabel. Was eine Methode von einer Funktion unterscheidet, ist in <a href="../261209_classes/261209_classes.html#nte-funktionen-methoden" class="quarto-xref">Hinweis&nbsp;<span>13.1</span></a> erklärt.</p>
 <div id="a635d390" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.128906Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.128831Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.130714Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.130365Z&quot;}}" data-execution_count="3">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb4"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> key <span class="kw">in</span> noten:</span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f'</span><span class="sc">{</span>key<span class="sc">}</span><span class="ss">: </span><span class="sc">{</span>noten[key]<span class="sc">}</span><span class="ss">'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
@@ -429,12 +459,22 @@ PPP: 4.5</code></pre>
 </div>
 </div>
 <p>Wenn festgestellt wird, dass eine Note fehlt – hier im Beispiel die Note für das Fach Informatik – kann diese wie im nächsten Beispiel eingefügt werden.</p>
-<div id="7f83f6ab" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.138625Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.138536Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.140426Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.140065Z&quot;}}" data-execution_count="6">
+<div id="7f83f6ab" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.138625Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.138536Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.140426Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.140065Z&quot;}}" data-execution_count="7">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb10"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb10-1"><a href="#cb10-1" aria-hidden="true" tabindex="-1"></a>noten[<span class="st">'I'</span>] <span class="op">=</span> <span class="dv">5</span></span>
 <span id="cb10-2"><a href="#cb10-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="bu">print</span>(noten)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb10-3"><a href="#cb10-3" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> fach, note <span class="kw">in</span> noten.items():</span>
+<span id="cb10-4"><a href="#cb10-4" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f'</span><span class="sc">{</span>fach<span class="sc">:.&lt;6}</span><span class="ss">: </span><span class="sc">{</span>note<span class="sc">}</span><span class="ss">'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
-<pre><code>{'D': 5, 'F': 4.5, 'E': 4, 'M': 3.5, 'C': 4, 'G': 3.5, 'Gg': 5, 'BG/Mu': 5, 'PPP': 4.5, 'I': 5}</code></pre>
+<pre><code>D.....: 5
+F.....: 4.5
+E.....: 4
+M.....: 3.5
+C.....: 4
+G.....: 3.5
+Gg....: 5
+BG/Mu.: 5
+PPP...: 4.5
+I.....: 5</code></pre>
 </div>
 </div>
 <p>Die Funktion zur Prüfung der Promotionsbestimmungen kann nun so angepasst werden, dass sie statt wie bisher eine Python-Liste ein Python-Dictionary entgegennimmt. Für die Prüfung werden nur die Noten benötigt, nicht aber die Fachbezeichnungen. Die Methode <code>values()</code> liefert genau das: alle <code>values</code> des Dictionaries, ohne die dazugehörigen <code>keys</code>.</p>
@@ -476,192 +516,72 @@ PPP: 4.5</code></pre>
 </div>
 </div>
 <p>In einem Python-Dictionary können auch Python-Dictionaries einem <code>key</code> als <code>value</code> zugeordnet werden.</p>
-<div id="062c4abd" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.146568Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.146500Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.149907Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.149554Z&quot;}}" data-execution_count="9">
+<div id="062c4abd" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.146568Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.146500Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.149907Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.149554Z&quot;}}">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb15"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb15-1"><a href="#cb15-1" aria-hidden="true" tabindex="-1"></a>klasse <span class="op">=</span> {</span>
 <span id="cb15-2"><a href="#cb15-2" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Mueller, Heidi'</span>: noten,</span>
 <span id="cb15-3"><a href="#cb15-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Ammann, Luca'</span>: {</span>
-<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Bachmann, Lea'</span>: {</span>
-<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-23"><a href="#cb15-23" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-24"><a href="#cb15-24" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-25"><a href="#cb15-25" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-26"><a href="#cb15-26" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-27"><a href="#cb15-27" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Brunner, Noah'</span>: {</span>
-<span id="cb15-28"><a href="#cb15-28" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="fl">3.5</span>,</span>
-<span id="cb15-29"><a href="#cb15-29" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="dv">3</span>,</span>
-<span id="cb15-30"><a href="#cb15-30" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-31"><a href="#cb15-31" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="fl">3.5</span>,</span>
-<span id="cb15-32"><a href="#cb15-32" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="fl">3.5</span>,</span>
-<span id="cb15-33"><a href="#cb15-33" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-34"><a href="#cb15-34" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-35"><a href="#cb15-35" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-36"><a href="#cb15-36" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-37"><a href="#cb15-37" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-38"><a href="#cb15-38" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-39"><a href="#cb15-39" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Frei, Mia'</span>: {</span>
-<span id="cb15-40"><a href="#cb15-40" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-41"><a href="#cb15-41" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-42"><a href="#cb15-42" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-43"><a href="#cb15-43" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-44"><a href="#cb15-44" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-45"><a href="#cb15-45" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-46"><a href="#cb15-46" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-47"><a href="#cb15-47" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="dv">6</span>,</span>
-<span id="cb15-48"><a href="#cb15-48" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-49"><a href="#cb15-49" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-50"><a href="#cb15-50" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-51"><a href="#cb15-51" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Gerber, Elias'</span>: {</span>
-<span id="cb15-52"><a href="#cb15-52" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-53"><a href="#cb15-53" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="fl">3.5</span>,</span>
-<span id="cb15-54"><a href="#cb15-54" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-55"><a href="#cb15-55" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-56"><a href="#cb15-56" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-57"><a href="#cb15-57" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-58"><a href="#cb15-58" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-59"><a href="#cb15-59" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-60"><a href="#cb15-60" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-61"><a href="#cb15-61" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="dv">6</span>,</span>
-<span id="cb15-62"><a href="#cb15-62" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-63"><a href="#cb15-63" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Graf, Lara'</span>: {</span>
-<span id="cb15-64"><a href="#cb15-64" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-65"><a href="#cb15-65" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-66"><a href="#cb15-66" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-67"><a href="#cb15-67" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="fl">3.5</span>,</span>
-<span id="cb15-68"><a href="#cb15-68" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-69"><a href="#cb15-69" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-70"><a href="#cb15-70" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-71"><a href="#cb15-71" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-72"><a href="#cb15-72" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-73"><a href="#cb15-73" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-74"><a href="#cb15-74" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-75"><a href="#cb15-75" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Huber, Levin'</span>: {</span>
-<span id="cb15-76"><a href="#cb15-76" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">3</span>,</span>
-<span id="cb15-77"><a href="#cb15-77" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="fl">3.5</span>,</span>
-<span id="cb15-78"><a href="#cb15-78" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="fl">3.5</span>,</span>
-<span id="cb15-79"><a href="#cb15-79" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-80"><a href="#cb15-80" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="fl">3.5</span>,</span>
-<span id="cb15-81"><a href="#cb15-81" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="dv">3</span>,</span>
-<span id="cb15-82"><a href="#cb15-82" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-83"><a href="#cb15-83" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-84"><a href="#cb15-84" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="fl">3.5</span>,</span>
-<span id="cb15-85"><a href="#cb15-85" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-86"><a href="#cb15-86" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-87"><a href="#cb15-87" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Keller, Anna'</span>: {</span>
-<span id="cb15-88"><a href="#cb15-88" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-89"><a href="#cb15-89" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-90"><a href="#cb15-90" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-91"><a href="#cb15-91" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-92"><a href="#cb15-92" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-93"><a href="#cb15-93" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-94"><a href="#cb15-94" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-95"><a href="#cb15-95" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-96"><a href="#cb15-96" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-97"><a href="#cb15-97" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-98"><a href="#cb15-98" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-99"><a href="#cb15-99" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Meier, Jonas'</span>: {</span>
-<span id="cb15-100"><a href="#cb15-100" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-101"><a href="#cb15-101" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-102"><a href="#cb15-102" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-103"><a href="#cb15-103" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-104"><a href="#cb15-104" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-105"><a href="#cb15-105" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="fl">3.5</span>,</span>
-<span id="cb15-106"><a href="#cb15-106" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-107"><a href="#cb15-107" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-108"><a href="#cb15-108" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-109"><a href="#cb15-109" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-110"><a href="#cb15-110" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-111"><a href="#cb15-111" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Moser, Elena'</span>: {</span>
-<span id="cb15-112"><a href="#cb15-112" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-113"><a href="#cb15-113" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="dv">6</span>,</span>
-<span id="cb15-114"><a href="#cb15-114" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-115"><a href="#cb15-115" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-116"><a href="#cb15-116" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-117"><a href="#cb15-117" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-118"><a href="#cb15-118" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-119"><a href="#cb15-119" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-120"><a href="#cb15-120" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-121"><a href="#cb15-121" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-122"><a href="#cb15-122" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-123"><a href="#cb15-123" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Schmid, Nico'</span>: {</span>
-<span id="cb15-124"><a href="#cb15-124" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-125"><a href="#cb15-125" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="fl">3.5</span>,</span>
-<span id="cb15-126"><a href="#cb15-126" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-127"><a href="#cb15-127" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="dv">3</span>,</span>
-<span id="cb15-128"><a href="#cb15-128" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="fl">3.5</span>,</span>
-<span id="cb15-129"><a href="#cb15-129" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-130"><a href="#cb15-130" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-131"><a href="#cb15-131" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-132"><a href="#cb15-132" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-133"><a href="#cb15-133" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-134"><a href="#cb15-134" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-135"><a href="#cb15-135" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Steiner, Sophie'</span>: {</span>
-<span id="cb15-136"><a href="#cb15-136" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-137"><a href="#cb15-137" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-138"><a href="#cb15-138" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-139"><a href="#cb15-139" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-140"><a href="#cb15-140" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-141"><a href="#cb15-141" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-142"><a href="#cb15-142" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-143"><a href="#cb15-143" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-144"><a href="#cb15-144" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-145"><a href="#cb15-145" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-146"><a href="#cb15-146" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-147"><a href="#cb15-147" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Weber, Tim'</span>: {</span>
-<span id="cb15-148"><a href="#cb15-148" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="fl">3.5</span>,</span>
-<span id="cb15-149"><a href="#cb15-149" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-150"><a href="#cb15-150" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="fl">3.5</span>,</span>
-<span id="cb15-151"><a href="#cb15-151" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-152"><a href="#cb15-152" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-153"><a href="#cb15-153" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-154"><a href="#cb15-154" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-155"><a href="#cb15-155" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-156"><a href="#cb15-156" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-157"><a href="#cb15-157" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-158"><a href="#cb15-158" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-159"><a href="#cb15-159" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Wyss, Laura'</span>: {</span>
-<span id="cb15-160"><a href="#cb15-160" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-161"><a href="#cb15-161" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-162"><a href="#cb15-162" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-163"><a href="#cb15-163" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-164"><a href="#cb15-164" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-165"><a href="#cb15-165" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-166"><a href="#cb15-166" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-167"><a href="#cb15-167" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="fl">5.5</span>,</span>
-<span id="cb15-168"><a href="#cb15-168" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="dv">5</span>,</span>
-<span id="cb15-169"><a href="#cb15-169" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-170"><a href="#cb15-170" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-171"><a href="#cb15-171" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Zimmermann, Leon'</span>: {</span>
-<span id="cb15-172"><a href="#cb15-172" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-173"><a href="#cb15-173" aria-hidden="true" tabindex="-1"></a>        <span class="st">'F'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-174"><a href="#cb15-174" aria-hidden="true" tabindex="-1"></a>        <span class="st">'E'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-175"><a href="#cb15-175" aria-hidden="true" tabindex="-1"></a>        <span class="st">'M'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-176"><a href="#cb15-176" aria-hidden="true" tabindex="-1"></a>        <span class="st">'C'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-177"><a href="#cb15-177" aria-hidden="true" tabindex="-1"></a>        <span class="st">'G'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-178"><a href="#cb15-178" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-179"><a href="#cb15-179" aria-hidden="true" tabindex="-1"></a>        <span class="st">'BG/Mu'</span>: <span class="fl">4.5</span>,</span>
-<span id="cb15-180"><a href="#cb15-180" aria-hidden="true" tabindex="-1"></a>        <span class="st">'PPP'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-181"><a href="#cb15-181" aria-hidden="true" tabindex="-1"></a>        <span class="st">'I'</span>: <span class="dv">4</span>,</span>
-<span id="cb15-182"><a href="#cb15-182" aria-hidden="true" tabindex="-1"></a>    },</span>
-<span id="cb15-183"><a href="#cb15-183" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb15-4"><a href="#cb15-4" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="fl">4.5</span>, <span class="st">'F'</span>: <span class="dv">4</span>, <span class="st">'E'</span>: <span class="dv">5</span>, <span class="st">'M'</span>: <span class="fl">4.5</span>, <span class="st">'C'</span>: <span class="dv">4</span>, <span class="st">'G'</span>: <span class="dv">5</span>, </span>
+<span id="cb15-5"><a href="#cb15-5" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="fl">4.5</span>, <span class="st">'BG/Mu'</span>: <span class="dv">5</span>, <span class="st">'PPP'</span>: <span class="fl">4.5</span>, <span class="st">'I'</span>: <span class="fl">5.5</span></span>
+<span id="cb15-6"><a href="#cb15-6" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-7"><a href="#cb15-7" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Bachmann, Lea'</span>: {</span>
+<span id="cb15-8"><a href="#cb15-8" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="fl">5.5</span>, <span class="st">'F'</span>: <span class="dv">5</span>, <span class="st">'E'</span>: <span class="fl">5.5</span>, <span class="st">'M'</span>: <span class="dv">4</span>, <span class="st">'C'</span>: <span class="fl">4.5</span>, <span class="st">'G'</span>: <span class="dv">5</span>, </span>
+<span id="cb15-9"><a href="#cb15-9" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">5</span>, <span class="st">'BG/Mu'</span>: <span class="fl">5.5</span>, <span class="st">'PPP'</span>: <span class="dv">5</span>, <span class="st">'I'</span>: <span class="fl">4.5</span></span>
+<span id="cb15-10"><a href="#cb15-10" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-11"><a href="#cb15-11" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Brunner, Noah'</span>: {</span>
+<span id="cb15-12"><a href="#cb15-12" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="fl">3.5</span>, <span class="st">'F'</span>: <span class="dv">3</span>, <span class="st">'E'</span>: <span class="dv">4</span>, <span class="st">'M'</span>: <span class="fl">3.5</span>, <span class="st">'C'</span>: <span class="fl">3.5</span>, <span class="st">'G'</span>: <span class="dv">4</span>, </span>
+<span id="cb15-13"><a href="#cb15-13" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">4</span>, <span class="st">'BG/Mu'</span>: <span class="fl">4.5</span>, <span class="st">'PPP'</span>: <span class="dv">4</span>, <span class="st">'I'</span>: <span class="dv">4</span></span>
+<span id="cb15-14"><a href="#cb15-14" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-15"><a href="#cb15-15" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Frei, Mia'</span>: {</span>
+<span id="cb15-16"><a href="#cb15-16" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">5</span>, <span class="st">'F'</span>: <span class="fl">5.5</span>, <span class="st">'E'</span>: <span class="dv">5</span>, <span class="st">'M'</span>: <span class="dv">5</span>, <span class="st">'C'</span>: <span class="fl">5.5</span>, <span class="st">'G'</span>: <span class="fl">4.5</span>, </span>
+<span id="cb15-17"><a href="#cb15-17" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">5</span>, <span class="st">'BG/Mu'</span>: <span class="dv">6</span>, <span class="st">'PPP'</span>: <span class="fl">5.5</span>, <span class="st">'I'</span>: <span class="dv">5</span></span>
+<span id="cb15-18"><a href="#cb15-18" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-19"><a href="#cb15-19" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Gerber, Elias'</span>: {</span>
+<span id="cb15-20"><a href="#cb15-20" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">4</span>, <span class="st">'F'</span>: <span class="fl">3.5</span>, <span class="st">'E'</span>: <span class="fl">4.5</span>, <span class="st">'M'</span>: <span class="fl">5.5</span>, <span class="st">'C'</span>: <span class="dv">5</span>, <span class="st">'G'</span>: <span class="dv">4</span>, </span>
+<span id="cb15-21"><a href="#cb15-21" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="fl">4.5</span>, <span class="st">'BG/Mu'</span>: <span class="dv">4</span>, <span class="st">'PPP'</span>: <span class="dv">4</span>, <span class="st">'I'</span>: <span class="dv">6</span></span>
+<span id="cb15-22"><a href="#cb15-22" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-23"><a href="#cb15-23" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Graf, Lara'</span>: {</span>
+<span id="cb15-24"><a href="#cb15-24" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="fl">4.5</span>, <span class="st">'F'</span>: <span class="fl">4.5</span>, <span class="st">'E'</span>: <span class="dv">5</span>, <span class="st">'M'</span>: <span class="fl">3.5</span>, <span class="st">'C'</span>: <span class="dv">4</span>, <span class="st">'G'</span>: <span class="fl">4.5</span>, </span>
+<span id="cb15-25"><a href="#cb15-25" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">4</span>, <span class="st">'BG/Mu'</span>: <span class="dv">5</span>, <span class="st">'PPP'</span>: <span class="dv">5</span>, <span class="st">'I'</span>: <span class="dv">4</span></span>
+<span id="cb15-26"><a href="#cb15-26" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-27"><a href="#cb15-27" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Huber, Levin'</span>: {</span>
+<span id="cb15-28"><a href="#cb15-28" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">3</span>, <span class="st">'F'</span>: <span class="fl">3.5</span>, <span class="st">'E'</span>: <span class="fl">3.5</span>, <span class="st">'M'</span>: <span class="dv">4</span>, <span class="st">'C'</span>: <span class="fl">3.5</span>, <span class="st">'G'</span>: <span class="dv">3</span>, </span>
+<span id="cb15-29"><a href="#cb15-29" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">4</span>, <span class="st">'BG/Mu'</span>: <span class="dv">4</span>, <span class="st">'PPP'</span>: <span class="fl">3.5</span>, <span class="st">'I'</span>: <span class="fl">4.5</span></span>
+<span id="cb15-30"><a href="#cb15-30" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-31"><a href="#cb15-31" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Keller, Anna'</span>: {</span>
+<span id="cb15-32"><a href="#cb15-32" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">5</span>, <span class="st">'F'</span>: <span class="fl">4.5</span>, <span class="st">'E'</span>: <span class="fl">4.5</span>, <span class="st">'M'</span>: <span class="dv">5</span>, <span class="st">'C'</span>: <span class="dv">5</span>, <span class="st">'G'</span>: <span class="fl">5.5</span>, </span>
+<span id="cb15-33"><a href="#cb15-33" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">5</span>, <span class="st">'BG/Mu'</span>: <span class="dv">5</span>, <span class="st">'PPP'</span>: <span class="fl">4.5</span>, <span class="st">'I'</span>: <span class="dv">5</span></span>
+<span id="cb15-34"><a href="#cb15-34" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-35"><a href="#cb15-35" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Meier, Jonas'</span>: {</span>
+<span id="cb15-36"><a href="#cb15-36" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">4</span>, <span class="st">'F'</span>: <span class="dv">4</span>, <span class="st">'E'</span>: <span class="dv">4</span>, <span class="st">'M'</span>: <span class="fl">4.5</span>, <span class="st">'C'</span>: <span class="dv">4</span>, <span class="st">'G'</span>: <span class="fl">3.5</span>, </span>
+<span id="cb15-37"><a href="#cb15-37" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">4</span>, <span class="st">'BG/Mu'</span>: <span class="fl">4.5</span>, <span class="st">'PPP'</span>: <span class="dv">4</span>, <span class="st">'I'</span>: <span class="dv">5</span></span>
+<span id="cb15-38"><a href="#cb15-38" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-39"><a href="#cb15-39" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Moser, Elena'</span>: {</span>
+<span id="cb15-40"><a href="#cb15-40" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="fl">5.5</span>, <span class="st">'F'</span>: <span class="dv">6</span>, <span class="st">'E'</span>: <span class="fl">5.5</span>, <span class="st">'M'</span>: <span class="fl">4.5</span>, <span class="st">'C'</span>: <span class="fl">4.5</span>, <span class="st">'G'</span>: <span class="dv">5</span>, </span>
+<span id="cb15-41"><a href="#cb15-41" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="fl">5.5</span>, <span class="st">'BG/Mu'</span>: <span class="dv">5</span>, <span class="st">'PPP'</span>: <span class="fl">5.5</span>, <span class="st">'I'</span>: <span class="fl">4.5</span></span>
+<span id="cb15-42"><a href="#cb15-42" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-43"><a href="#cb15-43" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Schmid, Nico'</span>: {</span>
+<span id="cb15-44"><a href="#cb15-44" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">4</span>, <span class="st">'F'</span>: <span class="fl">3.5</span>, <span class="st">'E'</span>: <span class="dv">4</span>, <span class="st">'M'</span>: <span class="dv">3</span>, <span class="st">'C'</span>: <span class="fl">3.5</span>, <span class="st">'G'</span>: <span class="dv">4</span>, </span>
+<span id="cb15-45"><a href="#cb15-45" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="fl">4.5</span>, <span class="st">'BG/Mu'</span>: <span class="dv">5</span>, <span class="st">'PPP'</span>: <span class="dv">4</span>, <span class="st">'I'</span>: <span class="fl">4.5</span></span>
+<span id="cb15-46"><a href="#cb15-46" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-47"><a href="#cb15-47" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Steiner, Sophie'</span>: {</span>
+<span id="cb15-48"><a href="#cb15-48" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="fl">4.5</span>, <span class="st">'F'</span>: <span class="dv">5</span>, <span class="st">'E'</span>: <span class="dv">5</span>, <span class="st">'M'</span>: <span class="fl">4.5</span>, <span class="st">'C'</span>: <span class="dv">4</span>, <span class="st">'G'</span>: <span class="fl">4.5</span>, </span>
+<span id="cb15-49"><a href="#cb15-49" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">5</span>, <span class="st">'BG/Mu'</span>: <span class="fl">5.5</span>, <span class="st">'PPP'</span>: <span class="dv">5</span>, <span class="st">'I'</span>: <span class="dv">5</span></span>
+<span id="cb15-50"><a href="#cb15-50" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-51"><a href="#cb15-51" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Weber, Tim'</span>: {</span>
+<span id="cb15-52"><a href="#cb15-52" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="fl">3.5</span>, <span class="st">'F'</span>: <span class="dv">4</span>, <span class="st">'E'</span>: <span class="fl">3.5</span>, <span class="st">'M'</span>: <span class="dv">5</span>, <span class="st">'C'</span>: <span class="fl">4.5</span>, <span class="st">'G'</span>: <span class="dv">4</span>, </span>
+<span id="cb15-53"><a href="#cb15-53" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">4</span>, <span class="st">'BG/Mu'</span>: <span class="dv">4</span>, <span class="st">'PPP'</span>: <span class="fl">4.5</span>, <span class="st">'I'</span>: <span class="fl">5.5</span></span>
+<span id="cb15-54"><a href="#cb15-54" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-55"><a href="#cb15-55" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Wyss, Laura'</span>: {</span>
+<span id="cb15-56"><a href="#cb15-56" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">5</span>, <span class="st">'F'</span>: <span class="fl">4.5</span>, <span class="st">'E'</span>: <span class="fl">5.5</span>, <span class="st">'M'</span>: <span class="dv">4</span>, <span class="st">'C'</span>: <span class="dv">4</span>, <span class="st">'G'</span>: <span class="dv">5</span>, </span>
+<span id="cb15-57"><a href="#cb15-57" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="fl">4.5</span>, <span class="st">'BG/Mu'</span>: <span class="fl">5.5</span>, <span class="st">'PPP'</span>: <span class="dv">5</span>, <span class="st">'I'</span>: <span class="fl">4.5</span></span>
+<span id="cb15-58"><a href="#cb15-58" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-59"><a href="#cb15-59" aria-hidden="true" tabindex="-1"></a>    <span class="st">'Zimmermann, Leon'</span>: {</span>
+<span id="cb15-60"><a href="#cb15-60" aria-hidden="true" tabindex="-1"></a>        <span class="st">'D'</span>: <span class="dv">4</span>, <span class="st">'F'</span>: <span class="fl">4.5</span>, <span class="st">'E'</span>: <span class="dv">4</span>, <span class="st">'M'</span>: <span class="dv">4</span>, <span class="st">'C'</span>: <span class="fl">4.5</span>, <span class="st">'G'</span>: <span class="fl">4.5</span>, </span>
+<span id="cb15-61"><a href="#cb15-61" aria-hidden="true" tabindex="-1"></a>        <span class="st">'Gg'</span>: <span class="dv">4</span>, <span class="st">'BG/Mu'</span>: <span class="fl">4.5</span>, <span class="st">'PPP'</span>: <span class="dv">4</span>, <span class="st">'I'</span>: <span class="dv">4</span></span>
+<span id="cb15-62"><a href="#cb15-62" aria-hidden="true" tabindex="-1"></a>        },</span>
+<span id="cb15-63"><a href="#cb15-63" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<p>Nun kann über die Datenstruktur <code>klasse</code> iteriert werden und für jede Schülerin bzw. jeden Schüler ausgegeben werden, ob die Promotionsbedingungen erfüllt sind.</p>
+<p>Nun kann über das Dictionary <code>klasse</code> iteriert werden und für jede Schülerin bzw. jeden Schüler ausgegeben werden, ob die Promotionsbedingungen erfüllt sind.</p>
 <div id="681e5ac8" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.150649Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.150580Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.152255Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.151956Z&quot;}}" data-execution_count="10">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> sus, noten_sus <span class="kw">in</span> klasse.items():</span>
 <span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> check_term_result(noten_sus):</span>
@@ -770,10 +690,10 @@ BMI = \frac{kg}{m^2}
 <h3 data-number="E.2.1" class="anchored" data-anchor-id="aufgaben"><span class="header-section-number">E.2.1</span> Aufgaben</h3>
 <ol type="1">
 <li>Erfassen Sie die Kandidaten in einem Dictionary <code>kandidaten</code>.</li>
-<li>Implementieren Sie eine Funktion <code>bmi(length, weight)</code>.</li>
+<li>Implementieren Sie eine Funktion <code>calculate_bmi(height, weight)</code>.</li>
 <li>Iterieren Sie über das Dictionary <code>kandidaten</code> und geben Sie aus, ob ein Kandidat Normalgewicht hat oder unter- oder übergewichtig ist.</li>
 </ol>
-<div id="816b48b8" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.152958Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.152891Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.154409Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.154126Z&quot;}}" data-execution_count="11">
+<div id="816b48b8" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.152958Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.152891Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.154409Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.154126Z&quot;}}" data-execution_count="10">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb18"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb18-1"><a href="#cb18-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Dictionary</span></span>
 <span id="cb18-2"><a href="#cb18-2" aria-hidden="true" tabindex="-1"></a>kandidaten <span class="op">=</span> {</span>
 <span id="cb18-3"><a href="#cb18-3" aria-hidden="true" tabindex="-1"></a>    <span class="dv">1</span>: {<span class="st">'groesse'</span>: <span class="fl">1.72</span>, <span class="st">'gewicht'</span>: <span class="dv">52</span>},</span>
@@ -783,39 +703,39 @@ BMI = \frac{kg}{m^2}
 <span id="cb18-7"><a href="#cb18-7" aria-hidden="true" tabindex="-1"></a>    <span class="dv">5</span>: {<span class="st">'groesse'</span>: <span class="fl">1.60</span>, <span class="st">'gewicht'</span>: <span class="dv">105</span>},</span>
 <span id="cb18-8"><a href="#cb18-8" aria-hidden="true" tabindex="-1"></a>}</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<div id="663e509b" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.155521Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.155428Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.157037Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.156737Z&quot;}}" data-execution_count="12">
+<div id="663e509b" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.155521Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.155428Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.157037Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.156737Z&quot;}}" data-execution_count="8">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb19"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb19-1"><a href="#cb19-1" aria-hidden="true" tabindex="-1"></a><span class="co"># BMI Funktion</span></span>
-<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> bmi(length: <span class="bu">float</span>, weight: <span class="bu">float</span>) <span class="op">-&gt;</span> <span class="bu">float</span>:</span>
+<span id="cb19-2"><a href="#cb19-2" aria-hidden="true" tabindex="-1"></a><span class="kw">def</span> calculate_bmi(height: <span class="bu">float</span>, weight: <span class="bu">float</span>) <span class="op">-&gt;</span> <span class="bu">float</span>:</span>
 <span id="cb19-3"><a href="#cb19-3" aria-hidden="true" tabindex="-1"></a>    <span class="co">"""Berechnet den Body Mass Index (BMI).</span></span>
 <span id="cb19-4"><a href="#cb19-4" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb19-5"><a href="#cb19-5" aria-hidden="true" tabindex="-1"></a><span class="co">    Parameter:</span></span>
-<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a><span class="co">        length: Körpergrösse in Metern</span></span>
+<span id="cb19-6"><a href="#cb19-6" aria-hidden="true" tabindex="-1"></a><span class="co">        height: Körpergrösse in Metern</span></span>
 <span id="cb19-7"><a href="#cb19-7" aria-hidden="true" tabindex="-1"></a><span class="co">        weight: Gewicht in Kilogramm</span></span>
 <span id="cb19-8"><a href="#cb19-8" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb19-9"><a href="#cb19-9" aria-hidden="true" tabindex="-1"></a><span class="co">    Rückgabewert:</span></span>
 <span id="cb19-10"><a href="#cb19-10" aria-hidden="true" tabindex="-1"></a><span class="co">        BMI in kg/m²</span></span>
 <span id="cb19-11"><a href="#cb19-11" aria-hidden="true" tabindex="-1"></a><span class="co">    """</span></span>
-<span id="cb19-12"><a href="#cb19-12" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> weight <span class="op">/</span> length <span class="op">**</span> <span class="dv">2</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb19-12"><a href="#cb19-12" aria-hidden="true" tabindex="-1"></a>    <span class="cf">return</span> weight <span class="op">/</span> height <span class="op">**</span> <span class="dv">2</span></span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </div>
-<div id="2459c37a" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.157752Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.157687Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.159687Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.159416Z&quot;}}" data-execution_count="13">
+<div id="2459c37a" class="cell" data-quarto-private-1="{&quot;key&quot;:&quot;execution&quot;,&quot;value&quot;:{&quot;iopub.execute_input&quot;:&quot;2026-12-01T18:19:33.157752Z&quot;,&quot;iopub.status.busy&quot;:&quot;2026-12-01T18:19:33.157687Z&quot;,&quot;iopub.status.idle&quot;:&quot;2026-12-01T18:19:33.159687Z&quot;,&quot;shell.execute_reply&quot;:&quot;2026-12-01T18:19:33.159416Z&quot;}}" data-execution_count="12">
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb20"><pre class="sourceCode python code-with-copy"><code class="sourceCode python"><span id="cb20-1"><a href="#cb20-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Schleife</span></span>
 <span id="cb20-2"><a href="#cb20-2" aria-hidden="true" tabindex="-1"></a><span class="cf">for</span> nummer, werte <span class="kw">in</span> kandidaten.items():</span>
-<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>    wert <span class="op">=</span> bmi(werte[<span class="st">'groesse'</span>], werte[<span class="st">'gewicht'</span>])</span>
+<span id="cb20-3"><a href="#cb20-3" aria-hidden="true" tabindex="-1"></a>    bmi <span class="op">=</span> calculate_bmi(werte[<span class="st">'groesse'</span>], werte[<span class="st">'gewicht'</span>])</span>
 <span id="cb20-4"><a href="#cb20-4" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> wert <span class="op">&lt;</span> <span class="fl">18.5</span>:</span>
+<span id="cb20-5"><a href="#cb20-5" aria-hidden="true" tabindex="-1"></a>    <span class="cf">if</span> bmi <span class="op">&lt;</span> <span class="fl">18.5</span>:</span>
 <span id="cb20-6"><a href="#cb20-6" aria-hidden="true" tabindex="-1"></a>        kategorie <span class="op">=</span> <span class="st">'Untergewicht'</span></span>
-<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> wert <span class="op">&lt;</span> <span class="dv">25</span>:</span>
+<span id="cb20-7"><a href="#cb20-7" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> bmi <span class="op">&lt;</span> <span class="dv">25</span>:</span>
 <span id="cb20-8"><a href="#cb20-8" aria-hidden="true" tabindex="-1"></a>        kategorie <span class="op">=</span> <span class="st">'Normalgewicht'</span></span>
-<span id="cb20-9"><a href="#cb20-9" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> wert <span class="op">&lt;</span> <span class="dv">30</span>:</span>
+<span id="cb20-9"><a href="#cb20-9" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> bmi <span class="op">&lt;</span> <span class="dv">30</span>:</span>
 <span id="cb20-10"><a href="#cb20-10" aria-hidden="true" tabindex="-1"></a>        kategorie <span class="op">=</span> <span class="st">'Übergewicht'</span></span>
-<span id="cb20-11"><a href="#cb20-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> wert <span class="op">&lt;</span> <span class="dv">35</span>:</span>
+<span id="cb20-11"><a href="#cb20-11" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> bmi <span class="op">&lt;</span> <span class="dv">35</span>:</span>
 <span id="cb20-12"><a href="#cb20-12" aria-hidden="true" tabindex="-1"></a>        kategorie <span class="op">=</span> <span class="st">'Adipositas Grad 1'</span></span>
-<span id="cb20-13"><a href="#cb20-13" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> wert <span class="op">&lt;</span> <span class="dv">40</span>:</span>
+<span id="cb20-13"><a href="#cb20-13" aria-hidden="true" tabindex="-1"></a>    <span class="cf">elif</span> bmi <span class="op">&lt;</span> <span class="dv">40</span>:</span>
 <span id="cb20-14"><a href="#cb20-14" aria-hidden="true" tabindex="-1"></a>        kategorie <span class="op">=</span> <span class="st">'Adipositas Grad 2'</span></span>
 <span id="cb20-15"><a href="#cb20-15" aria-hidden="true" tabindex="-1"></a>    <span class="cf">else</span>:</span>
 <span id="cb20-16"><a href="#cb20-16" aria-hidden="true" tabindex="-1"></a>        kategorie <span class="op">=</span> <span class="st">'Adipositas Grad 3'</span></span>
 <span id="cb20-17"><a href="#cb20-17" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb20-18"><a href="#cb20-18" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f'Kandidat </span><span class="sc">{</span>nummer<span class="sc">}</span><span class="ss">: BMI </span><span class="sc">{</span>wert<span class="sc">:.1f}</span><span class="ss"> – </span><span class="sc">{</span>kategorie<span class="sc">}</span><span class="ss">'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb20-18"><a href="#cb20-18" aria-hidden="true" tabindex="-1"></a>    <span class="bu">print</span>(<span class="ss">f'Kandidat </span><span class="sc">{</span>nummer<span class="sc">}</span><span class="ss">: BMI </span><span class="sc">{</span>bmi<span class="sc">:.1f}</span><span class="ss"> – </span><span class="sc">{</span>kategorie<span class="sc">}</span><span class="ss">'</span>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>Kandidat 1: BMI 17.6 – Untergewicht
 Kandidat 2: BMI 23.1 – Normalgewicht
