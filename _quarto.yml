@@ -8,6 +8,10 @@ project:
 execute:
   freeze: true                 # niemals Code beim Build neu ausführen
 
+language:
+  crossref-nte-title: Hinweis   # Titel nummerierter Hinweis-Callouts (auch im HTML)
+  crossref-nte-prefix: Hinweis  # Querverweise auf Hinweis-Callouts (auch im HTML)
+
 book:
   title: "Unterlagen für das obligatorische Fach Informatik in der Klasse 1hP"
   author: "Jacques Mock Schindler"
