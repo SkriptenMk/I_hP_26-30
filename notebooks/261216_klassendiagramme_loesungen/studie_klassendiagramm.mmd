@@ -1,0 +1,18 @@
+classDiagram
+    direction TB
+    class Studie {
+        +bezeichnung: str
+        +add_kandidat(kandidat: FitCheck) None
+        +add_aus_dict(daten: dict) None
+        +durchschnitt_bmi() float
+        +print_auswertung() None
+        +anzahl_kategorie(kategorie: str) int
+    }
+    class FitCheck {
+        +name: str
+        +groesse: float
+        +gewicht: float
+        +bmi() float
+        +kategorie() str
+    }
+    Studie "1" --> "0..*" FitCheck : kandidaten
