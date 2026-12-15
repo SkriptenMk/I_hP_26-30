@@ -35,6 +35,7 @@ book:
         - notebooks/261125_funktionen_II/261125_funktionen_II.ipynb
         - notebooks/261202_dictionaries/261202_dictionaries.ipynb
         - notebooks/261209_classes/261209_classes.ipynb
+        - notebooks/261216_klassendiagramme/261216_klassendiagramme.ipynb
   appendices:                  # Musterlösungen (HTML und PDF)
     - notebooks/261021_listen/261021_listen_loesung.ipynb
     - notebooks/261104_loesungen/261104_loesungen.ipynb
@@ -42,6 +43,7 @@ book:
     - notebooks/261125_funktionen_II_loesungen/261125_funktionen_II_loesungen.ipynb
     - notebooks/261202_dictionaries_loesungen/261202_dictionaries_loesungen.ipynb
     - notebooks/261209_classes_loesungen/261209_classes_loesungen.ipynb
+    - notebooks/261216_klassendiagramme_loesungen/261216_klassendiagramme_loesungen.ipynb
 
 format:
   html:

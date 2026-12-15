@@ -1,0 +1,19 @@
+format:
+  html:
+    code-line-numbers: true
+    code-links:
+      - text: In Colab öffnen
+        icon: rocket-takeoff
+        href: https://colab.research.google.com/github/SkriptenMk/I_hP_26-30/blob/main/notebooks/261216_klassendiagramme/261216_klassendiagramme.ipynb
+      - text: In Binder öffnen
+        icon: box-arrow-up-right
+        href: https://mybinder.org/v2/gh/SkriptenMk/I_hP_26-30/main?labpath=notebooks%2F261216_klassendiagramme%2F261216_klassendiagramme.ipynb
+      - text: Notebook herunterladen
+        icon: download
+        href: 261216_klassendiagramme.ipynb
+  pdf:
+    code-line-numbers: true
+    header-includes: |
+      \hyphenation{
+        Ganzzahl-division
+      }
